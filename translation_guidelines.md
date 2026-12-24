@@ -218,16 +218,16 @@
 | South Edge Mine | шахта «Південний край»                               | |
 | South Fort Knot | Південний Форт-Нот                                   | |
 | South Knot City | Саут-Нот                                             | |
-| Southern Environmental Observatory | Північна екологічна обсерваторія                     | |
+| Southern Environmental Observatory | Південна екологічна обсерваторія                     | |
 | Spider Hill | Пагорб Павука                                        | |
-| Terminal Fort Knot | Термінальний Форт-Кнот                               | |
+| Terminal Fort Knot | Термінальний Форт-Нот                                | |
 | The Motherhood | Материнство                                          | Група жінок / Назва притулку |
 | Twin Creeks | Струмки-близнюки                                     | |
 | Twin Valley Mine | шахта «Долина Близнюків»                             | |
 | UCA (United Cities of America) | UCA                                                  | Об'єднані Міста Америки |
 | Villa Libre | Вілла Лібре                                          | Поселення в Австралії |
 | Warrigal Cliff | Скеля Варрігал                                       | |
-| West Fort Knot | Західний Форт-Кнот                                   | |
+| West Fort Knot | Західний Форт-Нот                                    | |
 | Western Environmental Observatory | Західна екологічна обсерваторія                      | |
 | Westbury Monorail | Монорейка Вестбері                                   | |
 | Windy Plateau | Вітряне плато                                        | |
